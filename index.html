@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filmkritik: Wir sind die Welle</title>
+<style>
+body { margin: 0; padding: 12px; font-family: sans-serif; background: #fff; }
+.browser-chrome { background: #f5f5f5; border: 0.5px solid #ddd; border-radius: 12px; overflow: hidden; max-width: 680px; margin: 0 auto; }
+.traffic-lights { background: #e0dede; padding: 8px 12px; display: flex; gap: 6px; align-items: center; }
+.dot { width: 12px; height: 12px; border-radius: 50%; }
+.dot-red { background: #ff5f57; }
+.dot-yellow { background: #febc2e; }
+.dot-green { background: #28c840; }
+.breadcrumb { background: #fff; border-bottom: 0.5px solid #ddd; padding: 6px 14px; font-size: 12px; color: #888; }
+.breadcrumb span { color: #bbb; margin: 0 4px; }
+.content-area { background: #fff; padding: 16px 20px 24px; display: grid; grid-template-columns: 170px 1fr; gap: 18px; }
+.series-title { font-size: 24px; font-weight: 500; color: #1a5c2e; margin: 0 0 10px 0; line-height: 1.2; }
+.poster-box { background: #0d2b18; border-radius: 8px; border: 0.5px solid #ddd; height: 250px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; position: relative; overflow: hidden; }
+.wave-lines { position: absolute; bottom: 0; left: 0; right: 0; height: 70px; opacity: 0.25; }
+.poster-wir, .poster-sind, .poster-die { font-size: 13px; letter-spacing: 2px; color: #a5d6b0; z-index: 1; text-transform: uppercase; }
+.poster-welle { font-size: 28px; font-weight: 500; color: #e8f5e9; letter-spacing: 4px; z-index: 1; text-transform: uppercase; }
+.poster-sub { font-size: 10px; color: #4caf50; z-index: 1; text-align: center; padding: 0 10px; letter-spacing: 1px; }
+.meta-table { width: 100%; font-size: 13px; margin-bottom: 10px; border-collapse: collapse; }
+.meta-table td { padding: 2px 0; vertical-align: top; color: #222; }
+.meta-table .label { color: #888; padding-right: 6px; white-space: nowrap; }
+.review-text { font-size: 13.5px; line-height: 1.7; color: #222; margin: 0; }
+</style>
+</head>
+<body>
+<div class="browser-chrome">
+  <div class="traffic-lights">
+    <div class="dot dot-red"></div>
+    <div class="dot dot-yellow"></div>
+    <div class="dot dot-green"></div>
+  </div>
+  <div class="breadcrumb">
+    Serien-Startseite <span>&#9658;</span> Charts <span>&#9658;</span> Neu im Stream <span>&#9658;</span> Alle Serien <span>&#9658;</span> <strong>Demnächst</strong>
+  </div>
+  <div class="content-area">
+    <div>
+      <div class="poster-box">
+        <svg class="wave-lines" viewBox="0 0 170 70" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 50 Q20 30 40 50 Q60 70 80 50 Q100 30 120 50 Q140 70 170 50" stroke="#4caf50" stroke-width="2" fill="none"/>
+          <path d="M0 60 Q25 40 50 60 Q75 80 100 60 Q125 40 150 60 Q160 70 170 60" stroke="#2e7d32" stroke-width="1.5" fill="none"/>
+        </svg>
+        <div class="poster-wir">Wir</div>
+        <div class="poster-sind">sind</div>
+        <div class="poster-die">die</div>
+        <div class="poster-welle">Welle</div>
+        <div class="poster-sub">Eine Netflix-Serie</div>
+      </div>
+    </div>
+    <div>
+      <h1 class="series-title">Wir sind die Welle</h1>
+      <table class="meta-table">
+        <tr><td class="label">Deutschland 2019</td><td>/ 6 Folgen, je ca. 45 Min.</td></tr>
+        <tr><td class="label">FSK</td><td>12</td></tr>
+        <tr><td class="label">Regie:</td><td>Rainer Matsutani, Ngo The Chau, Florian Hirsch</td></tr>
+        <tr><td class="label">Darsteller:</td><td>Ludwig Simon, Luise Befort, Michelle Barthel, Daniel Friedl, Benny Radjaipour</td></tr>
+        <tr><td class="label">Plattform:</td><td>Netflix</td></tr>
+      </table>
+      <p class="review-text">
+        <em>Wir sind die Welle</em> ist eine deutsche Netflix-Serie, die lose auf dem Roman &#8222;Die Welle&#8220; von Morton Rhue basiert. Im Mittelpunkt der Geschichte steht eine Gruppe von f&#252;nf Jugendlichen, die sich in ihrer Kleinstadt langweilen und w&#252;tend auf die Welt sind &#8211; auf Ungerechtigkeit, Klimazerst&#246;rung und Menschen, die einfach wegsehen.
+        <br><br>
+        Als der geheimnisvolle Tristan (Ludwig Simon) neu in die Stadt kommt, bringt er eine Idee mit: Zusammen k&#246;nnen sie etwas ver&#228;ndern. Die Gruppe nennt sich &#8222;Die Welle&#8220; und beginnt, gegen gro&#223;e Konzerne und korrupte Politiker zu k&#228;mpfen &#8211; zuerst mit friedlichen Aktionen, dann mit immer radikaleren Methoden. Besonders die mutige Zazie (Luise Befort) fragt sich bald: Wo ist die Grenze zwischen Widerstand und Gewalt?
+        <br><br>
+        Die Serie zeigt, wie schnell eine Bewegung au&#223;er Kontrolle geraten kann, wenn Idealismus und Wut sich verbinden. Themen wie Klimawandel, soziale Medien und Gruppendenken machen <em>Wir sind die Welle</em> zu einem sehr aktuellen und packenden Serienerlebnis &#8211; ideal f&#252;r alle, die nicht nur unterhalten werden wollen, sondern auch nachdenken m&#246;chten.
+      </p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
